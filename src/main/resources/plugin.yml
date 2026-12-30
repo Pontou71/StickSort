@@ -1,0 +1,13 @@
+name: SortStick
+version: 1.0.0
+main: com.example.sortstick.SortStickPlugin
+api-version: '1.21'
+commands:
+  sort:
+    description: Sort the container you are looking at or your inventory (excluding hotbar).
+    usage: /sort
+    permission: sortstick.use
+permissions:
+  sortstick.use:
+    description: Allows using the SORT stick and /sort command.
+    default: true

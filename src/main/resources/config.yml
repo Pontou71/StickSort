@@ -1,0 +1,2 @@
+# Cancel opening the chest GUI when right-clicking a container with a SORT stick
+cancel-chest-open: true
